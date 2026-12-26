@@ -1,0 +1,38 @@
+*{
+    background-color: #e60606;
+    border: 1px solid #deb30b;
+    padding: 10px;
+    margin: 10px;
+    display: flex;
+}
+
+div {
+    animation: move 2s infinite;
+    position: relative;
+    
+}
+.box {
+    width: 100px;
+    height: 100px;
+    background-color: #3498db;
+    margin: 20px auto;
+}
+.box {
+    width: 100px;
+    height: 100px;
+    background-color: #3498db;
+    margin: 20px auto;
+}
+
+@keyframes move {
+    from {
+        background-color: black;
+        border-radius: 50%;
+        left: 0;
+    }
+    to {
+        background-color: #3498db;
+        border-radius: 0;
+        left: 100px;
+    }
+}    
